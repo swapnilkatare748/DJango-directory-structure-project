@@ -1,0 +1,23 @@
+
+
+Create the vertual enviroment : python -m venv env
+Activate vertual env : env\Scripts\activate
+insatll django : pip install django
+create porject : django-admin startproject FoodApp
+Run : python manage.py runserver
+
+
+*****************------------------------------*********************
+
+Create a  Apps : 
+
+
+
+
+>>>>>>>>>>>>>>>>>------------------------------<<<<<<<<<<<<<<<<<<<<<
+
+python manage.py makemigrations menu
+python manage.py migrate
+
+>------------------------------------------------------------<
+
